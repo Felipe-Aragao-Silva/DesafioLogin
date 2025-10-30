@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DesafioLogin.Views.CadastroPage"
+             Title="Cadastro">
+    <VerticalStackLayout Padding="30,0" Spacing="25">
+
+        <Label Text="Crie sua conta"  
+               FontAttributes="Bold"
+               FontSize="24"
+               HorizontalOptions="Center"
+               Margin="0,10,0,0"/>
+
+        <Entry x:Name="NomeEntry" Placeholder="Nome Completo" Keyboard="Text"  />
+
+        <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Text"  />
+
+        <Entry x:Name="SenhaEntry" Placeholder="Senha" Keyboard="Text"/>
+
+        <!--Botões-->
+        <Button x:Name="Cadastrar"
+                Text="Cadastrar" 
+                HorizontalOptions="Fill" />
+
+        <Button x:Name="Cancelar"
+                Text="Cancelar"
+                Clicked="CancelarClicked"
+                HorizontalOptions="Fill" />
+    </VerticalStackLayout>
+</ContentPage>
